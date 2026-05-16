@@ -1,3 +1,6 @@
+﻿// Author: Alfredo Regla
+// Course: CECS 447 - Embedded Systems
+
 // Modes.h
 // Runs on TM4C123
 // Mode 1: PC1 -> MCU1 LED color and brightness control
