@@ -1,4 +1,4 @@
----
+﻿---
 
 <div align="center">
 
@@ -18,7 +18,7 @@ Department of Computer Engineering & Computer Science
 
 **Instructor:** Min He
 
-**Team Members:** Alfredo
+**Team Members:** Alfredo Regla
 
 </div>
 
@@ -198,7 +198,7 @@ We split the system into ten modules — five for each MCU — where each one ha
 
 | Module Name | Responsibility | Assigned To |
 |-------------|----------------|-------------|
-| Modes_MCU1.c | Handles Mode 1 (LED color and brightness), Mode 2 (color wheel on MCU1's side), and Mode 3 (MCU1 starts the chat) | Alfredo |
+| Modes_MCU1.c | Handles Mode 1 (LED color and brightness), Mode 2 (color wheel on MCU1's side), and Mode 3 (MCU1 starts the chat) | Alfredo Regla |
 | UART_MCU1.c | Sets up UART0 for the PC link and UART4 for talking to MCU2; handles the RX interrupt that watches for the `^` exit in Mode 2 | Paris |
 | GPIO_MCU1.c | Configures the RGB LED pins and both buttons on MCU1; handles SW1 and SW2 interrupts and controls the LED color | Gerald |
 | PLL_MCU1.c | Sets up the MCU1 clock so the baud rate math works out | Adrian |
@@ -208,7 +208,7 @@ We split the system into ten modules — five for each MCU — where each one ha
 
 | Module Name | Responsibility | Assigned To |
 |-------------|----------------|-------------|
-| Modes_MCU2.c | Handles Mode 2 (color wheel on MCU2's side), Mode 3 (MCU2's side of the chat), and the idle waiting state | Alfredo |
+| Modes_MCU2.c | Handles Mode 2 (color wheel on MCU2's side), Mode 3 (MCU2's side of the chat), and the idle waiting state | Alfredo Regla |
 | UART_MCU2.c | Sets up UART0 for the PC link and UART5 for talking to MCU1; handles all sending and receiving across all three modes | Paris |
 | GPIO_MCU2.c | Configures the RGB LED pins and both buttons on MCU2; handles SW1 and SW2 interrupts and controls the LED color | Gerald |
 | PLL_MCU2.c | Sets up the MCU2 clock so the baud rate math works out | Adrian |
@@ -305,7 +305,7 @@ We wrote a dedicated test function for each module and ran it in isolation befor
 
 | Module(s) | Assigned Team Member |
 |-----------|----------------------|
-| Modes_MCU1.c, Modes_MCU2.c | Alfredo |
+| Modes_MCU1.c, Modes_MCU2.c | Alfredo Regla |
 | UART_MCU1.c, UART_MCU2.c | Paris |
 | GPIO_MCU1.c, GPIO_MCU2.c | Gerald |
 | PLL_MCU1.c, PLL_MCU2.c, MCU1_main.c, MCU2_main.c | Adrian |
@@ -340,7 +340,7 @@ We wrote a dedicated test function for each module and ran it in isolation befor
 
 ## 6.3 Team Assignment
 
-Everyone worked together on integration and validation. Adrian handled the integration order. Paris checked UART link behavior. Gerald tested the LED and button behavior across all modes. Alfredo verified the mode state machine transitions and MCU-to-MCU sync.
+Everyone worked together on integration and validation. Adrian handled the integration order. Paris checked UART link behavior. Gerald tested the LED and button behavior across all modes. Alfredo Regla verified the mode state machine transitions and MCU-to-MCU sync.
 
 ---
 

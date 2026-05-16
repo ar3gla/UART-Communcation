@@ -1,9 +1,9 @@
-# CECS 447 – Project 2: UART Serial Communication
+﻿# CECS 447 – Project 2: UART Serial Communication
 
 **Course:** CECS 447 - Embedded Systems III  
 **Project:** Project 2 – Two-MCU UART Communication System  
 **Instructor:** Min He  
-**Author:** Alfredo  
+**Author:** Alfredo Regla  
 **Institution:** California State University, Long Beach
 
 ---
